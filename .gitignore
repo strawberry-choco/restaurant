@@ -1,1 +1,32 @@
+# Agent / tooling
 .agents
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies & build output (no build step today, kept for tooling)
+node_modules/
+dist/
+build/
+comp/
+
+# Temp / generated
+.screenshots/.tmp/
+*.tmp
