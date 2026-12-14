@@ -50,9 +50,9 @@ window.TOKYO_MENU = {
         { no: "S1", de: "Sake Sushi klein", en: "Salmon sushi small", descDe: "6 Stk. Sushi + 3 Stk. Maki", descEn: "6 pcs sushi + 3 pcs maki", allergens: ["D"], price: 12.90 },
         { no: "S2", de: "Sake Sushi groß", en: "Salmon sushi large", descDe: "10 Stk. Sushi + 3 Stk. Maki", descEn: "10 pcs sushi + 3 pcs maki", allergens: ["D"], price: 16.90 },
         { no: "S3", de: "Ebi Sushi", en: "Shrimp sushi", descDe: "10 Stk. Sushi + 3 Stk. Maki", descEn: "10 pcs sushi + 3 pcs maki", allergens: ["B"], price: 16.90 },
-        { no: "S4", de: "Lachs Sashimi", en: "Salmon sashimi", descDe: "10 Stk. Sushi + 3 Stk. Maki", descEn: "10 pcs sushi + 3 pcs maki", allergens: ["D"], price: 16.90 },
+        { no: "S4", de: "Lachs Sashimi", en: "Salmon sashimi", descDe: "6 Stk.", descEn: "6 pcs", allergens: ["D"], price: 16.90 },
         { no: "S5", de: "Aal Sushi", en: "Eel sushi", descDe: "10 Stk. Sushi + 3 Stk. Maki", descEn: "10 pcs sushi + 3 pcs maki", allergens: ["D"], price: 15.90 },
-        { no: "S6", de: "Lachs Maki", en: "Salmon maki", descDe: "12 Stk.", descEn: "12 pcs", allergens: ["D"], price: 9.50 },
+        { no: "S6", de: "Lachs Maki", en: "Salmon maki", descDe: "12 Stk.", descEn: "12 pcs", allergens: ["D", "N"], price: 9.50 },
         { no: "S7", de: "Gurken Maki", en: "Cucumber maki", descDe: "12 Stk.", descEn: "12 pcs", allergens: ["N"], price: 8.50, veg: true },
         { no: "S8", de: "Avocado Maki", en: "Avocado maki", descDe: "12 Stk.", descEn: "12 pcs", allergens: ["N"], price: 9.50, veg: true },
         { no: "S9", de: "Sakura Maki", en: "Sakura maki", descDe: "8 Stk. Lachs, Avocado, Bonsai", descEn: "8 pcs salmon, avocado, bonsai", allergens: ["D", "N"], price: 10.90 },
@@ -63,7 +63,7 @@ window.TOKYO_MENU = {
     },
     platte: {
       de: "Sushi Platte", en: "Sushi platter", items: [
-        { no: "—", de: "Sushi Platte", en: "Sushi platter", descDe: "12 Stk. Maki, 5 Stk. California Roll, 5 Stk. Ebi Tempura Roll, 10 Stk. Lachs Sushi, 6 Stk. Sashimi, 8 Stk. Philadelphia Maki", descEn: "12 pcs maki, 5 pcs California roll, 5 pcs ebi tempura roll, 10 pcs salmon sushi, 6 pcs sashimi, 8 pcs Philadelphia maki", allergens: ["B", "C", "D", "G", "N"], price: 49.90 }
+        { no: "—", de: "Sushi Platte", en: "Sushi platter", descDe: "12 Stk. Mix Maki, 5 Stk. California Rolle, 5 Stk. Ebi Tempura Rolle, 10 Stk. Lachs Sushi, 6 Stk. Sashimi, 8 Stk. Philadelphia Maki", descEn: "12 pcs mixed maki, 5 pcs California roll, 5 pcs ebi tempura roll, 10 pcs salmon sushi, 6 pcs sashimi, 8 pcs Philadelphia maki", allergens: ["B", "C", "D", "G", "N"], price: 49.90 }
       ]
     },
     rolle: {
@@ -73,8 +73,8 @@ window.TOKYO_MENU = {
         { no: "S15", de: "Dragon Roll", en: "Dragon roll", descDe: "Shrimps, Avocado, Aal", descEn: "Shrimp, avocado, eel", allergens: ["A", "B", "D", "N"], price: 15.90 },
         { no: "S16", de: "Philadelphia Roll", en: "Philadelphia roll", descDe: "Avocado, Lachs, Philadelphia Käse", descEn: "Avocado, salmon, cream cheese", allergens: ["D", "C", "G", "N"], price: 13.90 },
         { no: "S17", de: "California Roll", en: "California roll", descDe: "Avocado, Shrimps, Surimi", descEn: "Avocado, shrimp, surimi", allergens: ["A", "B", "N"], price: 13.90 },
-        { no: "S18", de: "Agamo Roll", en: "Agamo roll", descDe: "Ente, Urgewurzel", descEn: "Duck, root vegetables", allergens: ["A", "N"], price: 12.90 },
-        { no: "S19", de: "Mikado Roll", en: "Mikado roll", descDe: "Haselnuss, Avocado", descEn: "Hazelnut, avocado", allergens: ["F", "N"], price: 10.90 }
+        { no: "S18", de: "Agamo Roll", en: "Agamo roll", descDe: "Ente, Jungzwiebel", descEn: "Duck, spring onion", allergens: ["A", "N"], price: 12.90 },
+        { no: "S19", de: "Mikado Roll", en: "Mikado roll", descDe: "Haselnuss, Avocado", descEn: "Hazelnut, avocado", allergens: ["H", "N"], price: 10.90 }
       ]
     },
     bowl: {
@@ -122,15 +122,15 @@ window.TOKYO_MENU = {
     spezialitaeten: {
       de: "Spezialitäten", en: "Specialties", items: [
         { no: "20", de: "Acht Schätze", en: "Eight treasures", descDe: "3 Sorten Fleisch mit Gemüse", descEn: "Three kinds of meat with vegetables", allergens: ["E", "F"], price: 14.50 },
-        { no: "21", de: "Duftende Ente", en: "Fragrant duck", descDe: "Knusprige Ente mit Zwiebeln auf heißer Platte", descEn: "Crispy duck with onions on a hot plate", allergens: ["A"], price: 14.90 },
-        { no: "22", de: "Sonnenaufgang", en: "Sunrise", descDe: "Gebratenes Hühnerfleisch mit süß-saurer Sauce auf heißer Platte", descEn: "Fried chicken with sweet and sour sauce on a hot plate", allergens: ["A"], price: 13.90 },
-        { no: "23", de: "Früchte der Liebe", en: "Fruits of love", descDe: "Hühnerfleisch mit Ananas, Pilzen, Paprika auf heißer Platte", descEn: "Chicken with pineapple, mushrooms and peppers on a hot plate", allergens: [], price: 13.90 },
-        { no: "24", de: "Ente 5 Kostbarkeiten", en: "Duck five treasures", descDe: "Gebratene Ente mit Paprika, Zwiebeln, Bambus, Karotten auf heißer Platte", descEn: "Fried duck with peppers, onions, bamboo shoots and carrots on a hot plate", allergens: ["A", "F"], price: 14.50 },
+        { no: "21", de: "Duftende Ente", en: "Fragrant duck", descDe: "Knusprige Ente mit Zwiebeln auf heißer Pfanne", descEn: "Crispy duck with onions on a hot pan", allergens: ["A", "F"], price: 14.90 },
+        { no: "22", de: "Sonnenaufgang", en: "Sunrise", descDe: "Gebratenes Hühnerfleisch mit süß-saurer Sauce auf heißer Pfanne", descEn: "Fried chicken with sweet and sour sauce on a hot pan", allergens: ["A"], price: 13.90 },
+        { no: "23", de: "Früchte der Liebe", en: "Fruits of love", descDe: "Hühnerfleisch mit Ananas, Morcheln, Paprika auf heißer Pfanne", descEn: "Chicken with pineapple, morels and peppers on a hot pan", allergens: ["F"], price: 13.90 },
+        { no: "24", de: "Ente 5 Kostbarkeiten", en: "Duck five treasures", descDe: "Gebratene Ente mit Paprika, Zwiebeln, Bambus, Karotten auf heißer Pfanne", descEn: "Fried duck with peppers, onions, bamboo shoots and carrots on a hot pan", allergens: ["A", "F"], price: 14.50 },
         { no: "25", de: "Lachs Teriyaki", en: "Salmon teriyaki", descDe: "Lachs mit Gemüse angebraten in Teriyaki Sauce", descEn: "Salmon with vegetables pan-fried in teriyaki sauce", allergens: ["A", "D", "F", "G", "O"], price: 14.50 },
         { no: "25A", de: "Lachs nach Szechuan Art", en: "Salmon Sichuan style", allergens: ["D", "F"], price: 14.30 },
-        { no: "26", de: "Tick Tack", en: "Tick tack", descDe: "Gebratener Tofu mit Gemüse auf heißer Platte", descEn: "Fried tofu with vegetables on a hot plate", allergens: ["F"], price: 11.90 },
+        { no: "26", de: "Tick Tack", en: "Tick tack", descDe: "Gebratener Tofu mit Gemüse auf heißer Pfanne", descEn: "Fried tofu with vegetables on a hot pan", allergens: ["F"], price: 11.90 },
         { no: "27", de: "Fastenspeise der Buddhisten", en: "Buddhist vegetarian dish", descDe: "Verschiedenes Gemüse angebraten", descEn: "Mixed vegetables, stir-fried", allergens: ["F"], price: 10.90, veg: true },
-        { no: "27", de: "Garnelen nach Käser Art", en: "Prawns Käser style", descDe: "Riesengarnelen scharf angebraten mit Gemüse", descEn: "King prawns, spicy, pan-fried with vegetables", allergens: ["B", "F"], price: 16.90 }
+        { no: "29", de: "Garnelen nach Kaiser Art", en: "Prawns Kaiser style", descDe: "Riesengarnelen scharf angebraten mit Gemüse", descEn: "King prawns, spicy, pan-fried with vegetables", allergens: ["B", "F"], price: 16.90 }
       ]
     },
     ramen: {
@@ -156,7 +156,7 @@ window.TOKYO_MENU = {
         { no: "51", de: "Chop Suey", en: "Chop Suey", allergens: ["F"], price: 13.50 },
         { no: "52", de: "mit Paprika & Champignons", en: "with peppers and mushrooms", allergens: ["F"], price: 13.90 },
         { no: "53", de: "mit Zwiebeln", en: "with onions", allergens: ["F"], price: 13.90 },
-        { no: "54", de: "Gambian Rindfleisch", en: "Gambian beef", allergens: ["F"], price: 15.90 },
+        { no: "54", de: "Ganbian Rindfleisch", en: "Ganbian beef", allergens: ["F"], price: 15.90 },
         { no: "55", de: "nach Szechuan Art", en: "Sichuan style", allergens: ["F"], price: 13.90 },
         { no: "56", de: "mit Bambus & Pilzen", en: "with bamboo shoots and mushrooms", allergens: ["F"], price: 13.90 },
         { no: "57", de: "Sambal Rindfleisch", en: "Sambal beef", allergens: ["F"], price: 13.90 },
@@ -168,9 +168,9 @@ window.TOKYO_MENU = {
       de: "Hühnerfleisch", en: "Chicken", items: [
         { no: "61", de: "Chop Suey", en: "Chop Suey", allergens: ["F"], price: 11.90 },
         { no: "62", de: "Thai Curry Chicken", en: "Thai curry chicken", descDe: "mit gelbem oder rotem Curry", descEn: "with yellow or red curry", allergens: ["F"], price: 12.50 },
-        { no: "63", de: "Süßsauer", en: "Sweet and sour", allergens: ["F"], price: 12.50 },
+        { no: "63", de: "Süßsauer", en: "Sweet and sour", allergens: ["A", "F"], price: 12.50 },
         { no: "64", de: "nach Szechuan Art", en: "Sichuan style", allergens: ["F"], price: 12.50 },
-        { no: "65", de: "mit Bambus und Pilzen", en: "with bamboo shoots and mushrooms", allergens: ["F"], price: 12.50 },
+        { no: "65", de: "mit Bambus und Pilzen", en: "with bamboo shoots and mushrooms", allergens: ["F"], price: 12.90 },
         { no: "66", de: "Knuspriges Huhn mit gebratenen Sojabohnen", en: "Crispy chicken with fried soybeans", allergens: ["A", "F"], price: 14.50 },
         { no: "67", de: "Gambian Chicken", en: "Gambian chicken", allergens: ["F"], price: 13.90 },
         { no: "68", de: "Spezial gebackenes Huhn", en: "Special crispy chicken", allergens: ["A"], price: 13.50 },
@@ -193,14 +193,14 @@ window.TOKYO_MENU = {
         { no: "82", de: "nach Szechuan Art", en: "Sichuan style", allergens: ["F"], price: 10.90, veg: true },
         { no: "83", de: "mit Bambus & Pilzen", en: "with bamboo shoots and mushrooms", allergens: ["F"], price: 11.90, veg: true },
         { no: "84", de: "Mapo Tofu", en: "Mapo tofu", allergens: ["F"], price: 11.90, veg: true },
-        { no: "85", de: "mit rotem Curry", en: "with red curry", allergens: ["F"], price: 11.90, veg: true }
+        { no: "85", de: "mit rotem Curry", en: "with red curry", allergens: ["F"], price: 12.90, veg: true }
       ]
     }
   },
   lunch: {
     de: "Mittagsmenü", en: "Lunch menu",
-    noteDe: "Mo.–Fr. 11:00–14:30, außer Wochenende und Feiertage. Alle Menüs inklusive pikante Suppe, Frühlingsrolle oder Mini-Frühlingsrolle und Reis.",
-    noteEn: "Mon–Fri 11:00–14:30, excluding weekends and public holidays. All lunches include hot and sour soup, spring roll or mini spring roll, and rice.",
+    noteDe: "Mo.–Fr. 11:00–14:30, außer Wochenende und Feiertage. Alle Menüs inklusive pikante Suppe, Frühlingsrolle oder Minirolle und Reis.",
+    noteEn: "Mon–Fri 11:00–14:30, excluding weekends and public holidays. All lunches include hot and sour soup, spring roll or mini roll, and rice.",
     items: [
       { no: "M1", de: "Eierreis mit Hühnerfleisch", en: "Egg fried rice with chicken", allergens: ["C", "F"], price: 10.90 },
       { no: "M2", de: "Bratnudel mit Hühnerfleisch", en: "Fried noodles with chicken", allergens: ["A", "C", "F"], price: 10.90 },
@@ -209,15 +209,13 @@ window.TOKYO_MENU = {
       { no: "M5", de: "Huhn süß sauer", en: "Sweet and sour chicken", allergens: ["A"], price: 11.90 },
       { no: "M6", de: "Huhn nach Szechuan Art", en: "Chicken Sichuan style", allergens: ["F"], price: 11.90 },
       { no: "M7", de: "Huhn mit Bambus und Pilzen", en: "Chicken with bamboo shoots and mushrooms", allergens: ["F"], price: 11.90 },
-      { no: "M8", de: "Spezial gebackenes Huhn", en: "Special crispy chicken", allergens: ["A"], price: 11.90 },
-      { no: "M9", de: "Rindfleisch nach Szechuan Art", en: "Beef Sichuan style", allergens: ["F"], price: 11.90 },
+      { no: "M8", de: "Spezial gebackenes Huhn", en: "Special crispy chicken", allergens: ["A", "F"], price: 11.90 },
+      { no: "M9", de: "Rindfleisch nach Szechuan Art", en: "Beef Sichuan style", allergens: ["A"], price: 11.90 },
       { no: "M10", de: "Schweinefleisch nach Szechuan Art", en: "Pork Sichuan style", allergens: ["F"], price: 11.90 },
       { no: "M11", de: "Acht Schätze", en: "Eight treasures", allergens: ["E", "F"], price: 13.50 },
       { no: "M12", de: "Ente nach Art des Hauses", en: "Duck, house style", allergens: ["A", "F"], price: 13.90 },
       { no: "M13", de: "Knusprige Ente", en: "Crispy duck", allergens: ["A", "F"], price: 13.90 },
       { no: "M14", de: "Fastenspeise der Buddhisten", en: "Buddhist vegetarian dish", allergens: ["F"], price: 10.90 }
     ]
-  },
-  lunchNoteDe: "Die gedruckte Karte führt zwei Gerichte als Nr. 27; die Nummerierung bleibt hier wie gedruckt.",
-  lunchNoteEn: "The printed menu lists two dishes as no. 27; the numbering stays as printed here."
+  }
 };

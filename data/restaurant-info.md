@@ -6,7 +6,7 @@
 
 ## Öffnungszeiten
 
-- Mo. – So.: 11:00 – 15:00 und 17:00 – 22:00
+- Mo., Mi. – So.: 11:00 – 15:00 und 17:00 – 22:00
 - **Dienstags Ruhetag** (außer an Feiertagen)
 
 ## Logo

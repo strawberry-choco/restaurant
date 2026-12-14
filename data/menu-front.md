@@ -24,24 +24,24 @@
 
 | Nr. | Gericht | Beschreibung | Allergene | Preis |
 |-----|---------|--------------|-----------|-------|
-| S1 | Sake Sushi Klein | 6 Slk. Sushi + 3 Slk. Maki | (D) | € 12,90 |
-| S2 | Sake Sushi Gross | 10 Slk. Sushi + 3 Slk. Maki | (D) | € 16,90 |
-| S3 | Ebi Sushi | 10 Slk. Sushi + 3 Slk. Maki | (B) | € 16,90 |
-| S4 | Lachs Sashimi | 10 Slk. Sushi + 3 Slk. Maki | (D) | € 16,90 |
-| S5 | Aal Sushi | 10 Slk. Sushi + 3 Slk. Maki | (D) | € 15,90 |
-| S6 | Lachs Maki | 12 Slk. | (D) | € 9,50 |
-| S7 | Gurken Maki 🌱 | 12 Slk. | (N) | € 8,50 |
-| S8 | Avocado Maki 🌱 | 12 Slk. | (N) | € 9,50 |
-| S9 | Sakura Maki | 8 Slk. Lachs, Avocado, Bonsai | (D, N) | € 10,90 |
-| S10 | Chicken Maki | 8 Slk. | (A, N) | € 8,90 |
-| S11 | Avocado Sake Maki | 8 Slk. | (D, N) | € 10,50 |
-| S12 | Mango Maki 🌱 | 8 Slk. | (N) | € 8,50 |
+| S1 | Sake Sushi Klein | 6 Stk. Sushi + 3 Stk. Maki | (D) | € 12,90 |
+| S2 | Sake Sushi Gross | 10 Stk. Sushi + 3 Stk. Maki | (D) | € 16,90 |
+| S3 | Ebi Sushi | 10 Stk. Sushi + 3 Stk. Maki | (B) | € 16,90 |
+| S4 | Lachs Sashimi | 6 Stk. | (D) | € 16,90 |
+| S5 | Aal Sushi | 10 Stk. Sushi + 3 Stk. Maki | (D) | € 15,90 |
+| S6 | Lachs Maki | 12 Stk. | (D, N) | € 9,50 |
+| S7 | Gurken Maki 🌱 | 12 Stk. | (N) | € 8,50 |
+| S8 | Avocado Maki 🌱 | 12 Stk. | (N) | € 9,50 |
+| S9 | Sakura Maki | 8 Stk. Lachs, Avocado, Bonsai | (D, N) | € 10,90 |
+| S10 | Chicken Maki | 8 Stk. | (A, N) | € 8,90 |
+| S11 | Avocado Sake Maki | 8 Stk. | (D, N) | € 10,50 |
+| S12 | Mango Maki 🌱 | 8 Stk. | (N) | € 8,50 |
 
 ### Sushi Platte
 
 | Nr. | Gericht | Beschreibung | Allergene | Preis |
 |-----|---------|--------------|-----------|-------|
-| — | Sushi Platte | 12 Slk. Mak Maki, 5 Slk. California Role, 5 Slk. Ebi Tempura Role, 10 Slk. Lachs Sushi, 6 Slk. Sashimi, 8 Slk. Philadelphia Maki | (B, C, D, G, N) | € 49,90 |
+| — | Sushi Platte | 12 Stk. Mix Maki, 5 Stk. California Rolle, 5 Stk. Ebi Tempura Rolle, 10 Stk. Lachs Sushi, 6 Stk. Sashimi, 8 Stk. Philadelphia Maki | (B, C, D, G, N) | € 49,90 |
 
 ## Rolle
 
@@ -52,8 +52,8 @@
 | S15 | Dragon Roll | mit Shrimps, Avocado, Aal | (A, B, D, N) | € 15,90 |
 | S16 | Philadelphia Roll | Avocado, Lachs, Philadelphia Käse | (D, C, G, N) | € 13,90 |
 | S17 | California Roll | Avocado, Shrimps, Surimi | (A, B, N) | € 13,90 |
-| S18 | Agamo Roll | Ente, Urgewurzel | (A, N) | € 12,90 |
-| S19 | Mikado Roll | Haselnuss, Avocado | (F, N) | € 10,90 |
+| S18 | Agamo Roll | Ente, Jungzwiebel | (A, N) | € 12,90 |
+| S19 | Mikado Roll | Haselnuss, Avocado | (H, N) | € 10,90 |
 
 ## Bowl
 

@@ -22,7 +22,7 @@
       dishes: "Gerichte",
       openMenu: "Menü öffnen",
       closeMenu: "Menü schließen",
-      lunchIncludes: "Inklusive pikante Suppe, Frühlingsrolle oder Mini-Frühlingsrolle und Reis."
+      lunchIncludes: "Inklusive pikante Suppe, Frühlingsrolle oder Minirolle und Reis."
     },
     en: {
       locale: "en-IE",
@@ -37,7 +37,7 @@
       dishes: "dishes",
       openMenu: "Open menu",
       closeMenu: "Close menu",
-      lunchIncludes: "Includes hot and sour soup, spring roll or mini spring roll, and rice."
+      lunchIncludes: "Includes hot and sour soup, spring roll or mini roll, and rice."
     }
   };
 
@@ -193,8 +193,6 @@
         '<span class="price">' + price(item.price) + '</span>' +
       '</li>';
     }).join("");
-    var note = $("[data-lunch-note]");
-    if (note) note.textContent = data["note" + cap(lang)];
     var inc = $("[data-lunch-includes]");
     if (inc) inc.textContent = t[lang].lunchIncludes;
   }
