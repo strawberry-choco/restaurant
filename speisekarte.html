@@ -26,7 +26,7 @@
         <span class="brand-badge"><img src="assets/img/logo.png" alt=""></span>
         <span class="brand-name">Tokyo<span class="brand-sub">Restaurant · Sushi &amp; Wok</span></span>
       </a>
-      <nav class="main-nav" id="nav" aria-label="Hauptnavigation">
+      <nav class="main-nav" id="nav" aria-label="Hauptnavigation" data-de-aria="Hauptnavigation" data-en-aria="Main navigation">
         <a href="speisekarte.html" aria-current="page"><span class="l-de">Speisekarte</span><span class="l-en">Menu</span></a>
         <a href="mittagsmenue.html"><span class="l-de">Mittagsmenü</span><span class="l-en">Lunch</span></a>
         <a href="ueber-uns.html"><span class="l-de">Über uns</span><span class="l-en">About</span></a>
@@ -56,14 +56,14 @@
 
     <div class="menu-toolbar" data-no-print>
       <div class="wrap toolbar-inner">
-        <nav class="chips" aria-label="Menükategorien">
+        <nav class="chips" aria-label="Menükategorien" data-de-aria="Menükategorien" data-en-aria="Menu categories">
           <a class="chip" href="#gruppe-reis"><span class="l-de">Reis &amp; Nudeln</span><span class="l-en">Rice &amp; noodles</span></a>
           <a class="chip" href="#gruppe-sushi">Sushi</a>
           <a class="chip" href="#gruppe-wok"><span class="l-de">Wok &amp; Fleisch</span><span class="l-en">Wok &amp; meat</span></a>
           <a class="chip" href="#gruppe-dazu"><span class="l-de">Beilagen &amp; Dessert</span><span class="l-en">Sides &amp; dessert</span></a>
         </nav>
         <button class="tool-btn tool-btn--veg" type="button" data-veg-filter aria-pressed="false"><span class="l-de">Nur veggie</span><span class="l-en">Veggie only</span></button>
-        <button class="tool-btn" type="button" data-toggle-allergens aria-pressed="true">Allergene ausblenden</button>
+        <button class="tool-btn" type="button" data-toggle-allergens aria-pressed="false"><span class="l-de">Allergene ausblenden</span><span class="l-en">Hide allergens</span></button>
         <button class="tool-btn" type="button" data-print><span class="l-de">Drucken</span><span class="l-en">Print</span></button>
       </div>
     </div>
@@ -72,14 +72,17 @@
       <div data-menu-root></div>
 
       <noscript>
-        <p class="menu-notes" style="margin-bottom:2rem">Bitte aktivieren Sie JavaScript, um die Speisekarte zu sehen. Die gedruckte Karte finden Sie alternativ als Scan:
-          <a href="assets/img/menu-front.jpg">Vorderseite</a> · <a href="assets/img/menu-back.jpg">Rückseite</a>.
+        <p class="menu-notes" style="margin-bottom:2rem">
+          <span class="l-de">Bitte aktivieren Sie JavaScript, um die Speisekarte zu sehen. Die gedruckte Karte finden Sie alternativ als Scan:
+            <a href="assets/img/menu-front.jpg">Vorderseite</a> · <a href="assets/img/menu-back.jpg">Rückseite</a>.
+          </span>
+          <span class="l-en">Please enable JavaScript to see the menu. The printed menu is available as a scan: <a href="assets/img/menu-front.jpg">front</a> · <a href="assets/img/menu-back.jpg">back</a>.</span>
         </p>
       </noscript>
 
       <div class="menu-legend">
         <section>
-          <h3><span class="l-de">Allergene</span><span class="l-en">Allergens</span></h3>
+          <h2><span class="l-de">Allergene</span><span class="l-en">Allergens</span></h2>
           <ul class="allergen-list">
             <li><b>A</b><span><span class="l-de">glutenhaltiges Getreide</span><span class="l-en">cereals containing gluten</span></span></li>
             <li><b>B</b><span><span class="l-de">Krebstiere</span><span class="l-en">crustaceans</span></span></li>
@@ -133,7 +136,7 @@
       </div>
       <div class="footer-bottom">
         <p>© <span data-year>2026</span> Tokyo Restaurant · <a href="impressum.html">Impressum</a> · <a href="impressum.html#datenschutz"><span class="l-de">Datenschutz</span><span class="l-en">Privacy</span></a></p>
-        <p><span class="l-de">Fotos sind KI-generierte Symbolbilder.</span><span class="l-en">Photos are AI-generated placeholders.</span></p>
+        <p><span class="l-de">Fotos sind KI-generierte Symbolbilder.</span><span class="l-en">Photos are AI-generated illustrative images.</span></p>
       </div>
     </div>
   </footer>

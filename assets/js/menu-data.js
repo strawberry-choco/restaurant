@@ -106,7 +106,7 @@ window.TOKYO_MENU = {
         { no: "1", de: "Frühlingsrolle", en: "Spring roll", allergens: ["A", "C", "F"], price: 4.50 },
         { no: "2", de: "Mini Frühlingsrolle", en: "Mini spring rolls", allergens: ["A", "F"], price: 3.90 },
         { no: "3", de: "Hummerchips", en: "Prawn crackers", allergens: ["B"], price: 3.20 },
-        { no: "4", de: "Pikante Salat", en: "Spicy salad", allergens: [], price: 3.90 },
+        { no: "4", de: "Pikanter Salat", en: "Spicy salad", allergens: [], price: 3.90 },
         { no: "5", de: "Gebackene Garnelen", en: "Fried prawns", allergens: ["B", "F"], price: 5.90 },
         { no: "6", de: "Gemüsesuppe", en: "Vegetable soup", allergens: ["F"], price: 3.60 },
         { no: "7", de: "Pikante Suppe", en: "Hot and sour soup", allergens: ["C", "F"], price: 3.90 },

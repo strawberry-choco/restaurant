@@ -118,7 +118,7 @@
 
   function statusState(now) {
     var tt = t[lang];
-    if (now.day === "Tue") return { open: false, text: tt.closedToday };
+    if (now.day === "Tue") return { open: false, text: tt.closedToday + " · " + tt.opensAt + " " + nextOpen(now) };
     var m = now.minutes;
     if (m < 660) return { open: false, text: tt.opensAt + " 11:00" };
     if (m < 900) return { open: true, text: tt.openNow + " · " + tt.until + " 15:00" };
@@ -131,6 +131,10 @@
     var s = statusState(viennaNow());
     $$("[data-open-text]").forEach(function (el) { el.textContent = s.text; });
     $$("[data-open-dot]").forEach(function (el) {
+      el.classList.toggle("is-open", s.open);
+      el.classList.toggle("is-closed", !s.open);
+    });
+    $$(".status-pill").forEach(function (el) {
       el.classList.toggle("is-open", s.open);
       el.classList.toggle("is-closed", !s.open);
     });
@@ -218,10 +222,15 @@
     var btn = $("[data-toggle-allergens]");
     if (!btn) return;
     var hidden = document.body.classList.contains("hide-allergens");
-    btn.setAttribute("aria-pressed", hidden ? "false" : "true");
-    var label = btn.querySelector("span");
-    if (label) label.textContent = hidden ? t[lang].showAllergens : t[lang].hideAllergens;
-    else btn.textContent = hidden ? t[lang].showAllergens : t[lang].hideAllergens;
+    btn.setAttribute("aria-pressed", hidden ? "true" : "false");
+    var de = $(".l-de", btn);
+    var en = $(".l-en", btn);
+    if (de || en) {
+      if (de) de.textContent = hidden ? t.de.showAllergens : t.de.hideAllergens;
+      if (en) en.textContent = hidden ? t.en.showAllergens : t.en.hideAllergens;
+    } else {
+      btn.textContent = hidden ? t[lang].showAllergens : t[lang].hideAllergens;
+    }
   }
 
   var vegOnly = false;
@@ -340,6 +349,7 @@
       els.forEach(function (el) { el.classList.add("is-in"); });
       return;
     }
+    document.documentElement.classList.add("reveal-ready");
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
